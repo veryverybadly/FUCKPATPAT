@@ -33,7 +33,7 @@ public final class FuckPatPatClient implements ClientModInitializer {
                     VolumeConfig.get()
             );
 
-            Screens.getWidgets(screen).add(slider);
+            Screens.getWidgets(screen).add(0, slider);
             SLIDERS.put(screen, slider);
 
             if (RENDER_HOOKS.add(screen)) {
