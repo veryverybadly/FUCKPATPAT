@@ -1,7 +1,6 @@
 {
   "required": true,
   "package": "ru.veryverybadly.fuckpatpat.mixin",
-  "refmap": "fuckpatpat.refmap.json",
   "compatibilityLevel": "JAVA_25",
   "client": [
     "PatPatSoundManagerMixin"
