@@ -12,7 +12,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Properties;
 
-final class VolumeConfig {
+public final class VolumeConfig {
     private static final Logger LOGGER = LoggerFactory.getLogger("FUCKPATPAT");
     private static final Path FILE = FabricLoader.getInstance()
             .getConfigDir()
@@ -23,11 +23,11 @@ final class VolumeConfig {
     private VolumeConfig() {
     }
 
-    static float get() {
+    public static float get() {
         return volume;
     }
 
-    static void set(float value) {
+    public static void set(float value) {
         float next = clamp(value);
         if (Float.compare(volume, next) == 0) {
             return;
@@ -37,7 +37,7 @@ final class VolumeConfig {
         save();
     }
 
-    static void load() {
+    public static void load() {
         if (!Files.exists(FILE)) {
             return;
         }
