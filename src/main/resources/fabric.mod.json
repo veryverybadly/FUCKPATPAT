@@ -3,9 +3,9 @@
   "id": "fuckpatpat",
   "version": "${version}",
   "name": "FUCKPATPAT",
-  "description": "Adds an independent PatPat volume slider to the sound settings",
+  "description": "adds an PatPat volume slider to the sound settings",
   "authors": [
-    "veryverybadly"
+    "swrqq"
   ],
   "license": "MIT",
   "environment": "client",
